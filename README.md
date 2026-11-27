@@ -2759,3 +2759,6 @@ Qualquer arquivo criado em `resources/views/components/nome-componente.blade.php
 - **Slots Nomeados:** Blocos estruturados com `<x-slot:cabecalho>...</x-slot:cabecalho>`.
 
 ---
+
+# ok
+testegi
