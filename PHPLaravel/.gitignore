@@ -1,0 +1,12 @@
+# Laravel dependencies and environment files
+**/vendor/
+**/node_modules/
+**/.env
+**/.env.backup
+**/.phpunit.result.cache
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
